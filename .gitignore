@@ -1,0 +1,15 @@
+# 忽略 Python 快取與虛擬環境
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# 忽略本地資料庫檔案
+*.db
+*.sqlite3
+
+# 忽略測試用金鑰與韌體二進位檔（資安規範：絕不提交金鑰！）
+*.pem
+*.key
+*.bin
+*.sig
